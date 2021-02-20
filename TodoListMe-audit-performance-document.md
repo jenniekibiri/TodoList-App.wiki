@@ -39,6 +39,25 @@ It is important that the Web be accessible to everyone in order to provide equal
 Constrast - Background and foreground colors do not have a sufficient contrast ratio.
 Names and Labels -including labels,arial-roles and alt attributes which help the screen readers
 
+## best Practices
+![](https://i.imgur.com/b49H6zq.png)
+Best practices not met by the site
+Trust and the security - the site uses http instead of https
+                       - the site also uses frontend library with security vulnerabilty
+User Experience - the site serves images with low resolution
+Best practises follewed by the site:
+![](https://i.imgur.com/RHXBI4f.png)
+# SEO
+getting pages to rank higher in search engines such as Google
+What not met by the reports:
+![](https://i.imgur.com/v7kgoDD.png)
+![](https://i.imgur.com/yYqzptH.png)
 
-
-
+Seo requirements met by the site:
+![](https://i.imgur.com/101bJzh.png)
+# publisher ads
+To many ads can be bad for users and search engines
+can cause the site to get dragged down in resource calls, uncompressed image downloads, and excessive scripting
+![](https://i.imgur.com/v0Rotds.png)
+Below is an image of the network tab showing resources consumed by the site
+![](https://i.imgur.com/k1e149X.png)
