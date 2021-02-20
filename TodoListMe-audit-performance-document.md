@@ -61,3 +61,4 @@ can cause the site to get dragged down in resource calls, uncompressed image dow
 ![](https://i.imgur.com/v0Rotds.png)
 Below is an image of the network tab showing resources consumed by the site
 ![](https://i.imgur.com/k1e149X.png)
+
