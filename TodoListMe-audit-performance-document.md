@@ -1,0 +1,44 @@
+# LightHouse Report
+![Lighthouse-report](https://i.imgur.com/FI1Oxtt.png)
+
+The site is Really slow because of the low performance score (falls below 90)
+Performance score being the most important score -google want fast sites for easier ranking hence fast site are necessary
+
+Metric performance
+![Performance metrics](https://i.imgur.com/KOhL4YJ.png)
+## First contentful  paint 
+google penalises the slow sites
+The white and grey screen are the load time -in our case they are four
+with google that is a bad idea - they want the user to know that something is happening  instead of thinking something is broken 
+  feedback is always appreciated if stuff are working
+
+## time to interactive
+ User want to read and interact with the content
+
+getting the numbers down will improve the performance
+
+## how to improve the site performance
+Taking note and fixing details provided by lighthouse 
+![](https://i.imgur.com/sqxVjnd.png)
+The site uses png image whose 
+using jpeg and webp images provides better compression which means fast downloads and less data consumption
+The site is also slowed by unsed javascript -removinn the  unnecessary javascript in the code could increase the performance
+The site uses javascript library -jquery which uses alot of resources
+ads displayed on the site also contribute to slowing the site by introducing javascript 
+The site uses the http/1.1 protocol instead of http/2 protocol which has benifts over http/1.1
+
+Minifying javascript could also increase the performance
+Lighthouse also shows what the has done right
+![](https://i.imgur.com/mJazSe4.png)
+
+# Accesibilty
+Accessibility is the concept of whether a product or service can be used by everyone.
+
+It is important that the Web be accessible to everyone in order to provide equal access and equal opportunity to people with disabilities.
+ ![](https://i.imgur.com/x7M3Ssb.png)
+Constrast - Background and foreground colors do not have a sufficient contrast ratio.
+Names and Labels -including labels,arial-roles and alt attributes which help the screen readers
+
+
+
+
