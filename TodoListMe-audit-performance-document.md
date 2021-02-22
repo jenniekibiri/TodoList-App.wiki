@@ -72,7 +72,8 @@ Competitor site | Our Site
 ------------ | -------------
  ![Lighthouse-report](https://i.imgur.com/FI1Oxtt.png) | ![](https://i.imgur.com/rS3U412.png)
 Our competitor's site has a low performance | Our site by Far has a great performance
-Ways to optimize performance of our site.
+-----------------------------------------------------------------------------------------
+                   Ways to optimize performance of our site.
 
 
 Eliminate render-blocking resources - CSS is treated as a render blocking resource, which means that the browser won't render any processed content until the CSSOM is constructed. Make sure to keep your CSS lean, minify it, deliver it as quickly as possible, and use media types and queries to unblock rendering 
