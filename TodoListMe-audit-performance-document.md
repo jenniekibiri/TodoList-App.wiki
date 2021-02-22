@@ -59,6 +59,25 @@ Seo requirements met by the site:
 To many ads can be bad for users and search engines
 can cause the site to get dragged down in resource calls, uncompressed image downloads, and excessive scripting
 ![](https://i.imgur.com/v0Rotds.png)
-Below is an image of the network tab showing resources consumed by the site
+Below is an image of the network tab showing resources consumed by the advertisements on the site 
 ![](https://i.imgur.com/k1e149X.png)
+Network Tab 
+This tab shows the time different resources take to load  and the memory used by each resource
+
+from the image Javascript files takes the most memory
+![](https://i.imgur.com/IO4Gx3Y.png)
+Comparison of the two sites
+
+Competitor site | Our Site
+------------ | -------------
+ ![Lighthouse-report](https://i.imgur.com/FI1Oxtt.png) | ![](https://i.imgur.com/rS3U412.png)
+Our competitor's site has a low performance | Our site by Far has a great performance
+Ways to optimize performance of our site.
+
+
+Eliminate render-blocking resources - CSS is treated as a render blocking resource, which means that the browser won't render any processed content until the CSSOM is constructed. Make sure to keep your CSS lean, minify it, deliver it as quickly as possible, and use media types and queries to unblock rendering 
+
+
+
+
 
