@@ -50,4 +50,4 @@ Once the project set up is done run the ``` index.html``` file with LiveServer t
 ![](https://i.imgur.com/rGz3c1j.png)
 
 
-# Site Audit reports[Audit reports](https://github.com/jenniekibiri/TodoList-App/wiki/Audit-Reports--Competitor-Site-vs-Our-Site)
+# [Audit reports](https://github.com/jenniekibiri/TodoList-App/wiki/Audit-Reports--Competitor-Site-vs-Our-Site)
