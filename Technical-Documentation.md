@@ -3,13 +3,27 @@
 ## Start the project
 `npm install` to Install the required  dependencies
 
-Once the project set up is done run the ``` index.html``` file with LiveServer to have somthing like this.
+Once the project set up is done run the ``` index.html``` file with LiveServer to have something like this.
 
 ![](https://i.imgur.com/b8GPo8y.png)
 
-##Creating a new Todo
+##  Creating a new Todo
   - To create a new todo item write in the white rectangle with "what needs to be done?" placeholder.
 
+`  
+  Controller.prototype.addItem = function (title) {
+    var self = this;
+
+    if (title.trim() === "") {
+      return;
+    }
+
+    self.model.create(title, function () {
+      self.view.render("clearNewTodo");
+      self._filter(true);
+    });
+  };
+`
   ![](https://i.imgur.com/HIWoLy9.png)
 
 ## Editing a Todo
