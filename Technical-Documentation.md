@@ -14,7 +14,8 @@ Once the project set up is done run the ``` index.html``` file with LiveServer t
 
 ## Editing a Todo
  - To edit a todo item simply double tap on the item and  tap ``enter`` or outside the todo list to save
- -![](https://i.imgur.com/IizL0M3.png)
+
+ ![](https://i.imgur.com/IizL0M3.png)
 
 ## Removing Todo
 - There is red cross on the right side of each todo which should remove the todo if you click on it.
