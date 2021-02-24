@@ -1,4 +1,5 @@
-# LightHouse Report
+# LightHouse Report on [Competitors site](http://todolistme.net/)
+
 ![](https://i.imgur.com/ygdvy13.png)
 
 - The site is Really slow because of the low performance score (falls below 90).
@@ -14,11 +15,13 @@
 
 - Google penalizes the slow sites.
 
-- The white and grey screen are the load time -in our case they are four with google that is a bad practice - they want the user to know that something is happening  instead of thinking something is broken.
+- The white and grey screen are the load time 
+- in our case they are four with google that is a bad practice 
+- they want the user to know that something is happening  instead of thinking something is broken.
 
--feedback is always appreciated if stuff are working
+- feedback is always appreciated if stuff are working
 
-## time to interactive
+## Time to interactive
 - User want to read and interact with the content.
 
 - getting the numbers down will improve the performance.
@@ -28,7 +31,7 @@ Taking note and fixing details provided by lighthouse.
 
 ![](https://i.imgur.com/3o4ApRM.png)
 
-- The site uses png image whose instead of using jpeg and webp images provides better compression which means fast downloads and less data consumption
+- The site uses png  instead of using jpeg or webp images provides better compression which means fast downloads and less data consumption
 - The site is also slowed by unused JavaScript -removing the  unnecessary JavaScript in the code could increase the performance
 - The site uses JavaScript library -jQuery which uses a lot of resources
 - displayed on the site also contribute to slowing the site by introducing JavaScript 
@@ -46,16 +49,21 @@ Taking note and fixing details provided by lighthouse.
 
  ![](https://i.imgur.com/k7wgh1r.png)
 
-- Constrast - Background and foreground colors do not have a sufficient contrast ratio.
-- Names and Labels -including labels,arial-roles and alt attributes which help the screen readers
+- Contrast - Background and foreground colors do not have a sufficient contrast ratio.
+- Names and Labels -including labels, aria-roles and alt attributes which help the screen readers
 
 ### best Practices
 ![](https://i.imgur.com/JGsd5Md.png)
 
 ### Best practices not met by the site
-Trust and the security - the site uses http instead of https
-                       - the site also uses frontend library with security vulnerability
+Trust and the security 
+
+- the site uses http instead of https
+
+- the site also uses frontend library with security vulnerability
+
 User Experience - the site serves images with low resolution
+
 Best practices followed by the site:
 
 ![](https://i.imgur.com/RHXBI4f.png)
@@ -68,7 +76,7 @@ Best practices followed by the site:
 
 ![](https://i.imgur.com/NicYhXG.png)
 
-### Seo requirements met by the site:
+### SEO requirements met by the site:
 
 ![](https://i.imgur.com/101bJzh.png)
 
@@ -101,7 +109,9 @@ Our competitor's site has a low performance | Our site by Far has a great perfor
                    Ways to optimize performance of our site.
 
 
-- Eliminate render-blocking resources - CSS is treated as a render blocking resource, which means that the browser won't render any processed content until the CSSOM is constructed. Make sure to keep your CSS lean, minify it, deliver it as quickly as possible, and use media types and queries to unblock rendering 
+- Eliminate render-blocking resources 
+- CSS is treated as a render blocking resource, which means that the browser won't render any processed content until the CSSOM is constructed.
+ Make sure to keep your CSS lean, minify it, deliver it as quickly as possible, and use media types and queries to unblock rendering 
 
 
 
