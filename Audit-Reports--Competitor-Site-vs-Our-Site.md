@@ -1,12 +1,14 @@
 # LightHouse Report
-![Lighthouse-report](https://i.imgur.com/FI1Oxtt.png)
+![](https://i.imgur.com/ygdvy13.png)
 
 - The site is Really slow because of the low performance score (falls below 90).
 
 - Performance score being the most important score -google want fast sites for easier ranking hence fast site are necessary
+# Performance
+![](https://i.imgur.com/UZx2xpS.png)
 
 ## Metric performance
-![Performance metrics](https://i.imgur.com/KOhL4YJ.png)
+![](https://i.imgur.com/2573Szj.png)
 
 ## First contentful  paint 
 
@@ -24,7 +26,7 @@
 ## How to improve the site performance
 Taking note and fixing details provided by lighthouse.
 
-![](https://i.imgur.com/sqxVjnd.png)
+![](https://i.imgur.com/3o4ApRM.png)
 
 - The site uses png image whose instead of using jpeg and webp images provides better compression which means fast downloads and less data consumption
 - The site is also slowed by unused JavaScript -removing the  unnecessary JavaScript in the code could increase the performance
@@ -34,20 +36,21 @@ Taking note and fixing details provided by lighthouse.
 - Minifying JavaScript could also increase the performance
 - Lighthouse also shows what the has been done right.
 
-![](https://i.imgur.com/mJazSe4.png)
+![](https://i.imgur.com/zLJjLE5.png)
 
 # Accesibilty
+![](https://i.imgur.com/YW6Q4oW.png)
 - Accessibility is the concept of whether a product or service can be used by everyone.
 
 - It is important that the Web be accessible to everyone in order to provide equal access and equal opportunity to people with disabilities.
 
- ![](https://i.imgur.com/x7M3Ssb.png)
+ ![](https://i.imgur.com/k7wgh1r.png)
 
 - Constrast - Background and foreground colors do not have a sufficient contrast ratio.
 - Names and Labels -including labels,arial-roles and alt attributes which help the screen readers
 
 ### best Practices
-![](https://i.imgur.com/b49H6zq.png)
+![](https://i.imgur.com/JGsd5Md.png)
 
 ### Best practices not met by the site
 Trust and the security - the site uses http instead of https
@@ -58,20 +61,24 @@ Best practices followed by the site:
 ![](https://i.imgur.com/RHXBI4f.png)
 
 # SEO
+![](https://i.imgur.com/Zc8CLMt.png)
+
 - getting pages to rank higher in search engines such as Google
 - What not met by the reports:
-![](https://i.imgur.com/v7kgoDD.png)
 
-![](https://i.imgur.com/yYqzptH.png)
+![](https://i.imgur.com/NicYhXG.png)
 
 ### Seo requirements met by the site:
+
 ![](https://i.imgur.com/101bJzh.png)
 
 # publisher ads
+![](https://i.imgur.com/lOJ30BK.png)
+
 - To many ads can be bad for users and search engines.
 - they can cause the site to get dragged down in resource calls, uncompressed image downloads, and excessive scripting.
 
-![](https://i.imgur.com/v0Rotds.png)
+![](https://i.imgur.com/tD5IpC5.png)
 
 - Below is an image of the network tab showing resources consumed by the advertisements on the site.
 
