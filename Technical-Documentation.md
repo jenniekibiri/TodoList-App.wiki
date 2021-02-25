@@ -2,7 +2,22 @@
 
 ## Start the project
 `npm install` to Install the required  dependencies
+Folder Structure
 
+Folder Structure
+├── ```
+├── Js 
+│   ├── app.js
+│   ├── controller.js
+│   ├── Helpers.js 
+│   ├── model.js
+│   ├── store.js
+│   ├── template.js
+│   └── view.js
+├── Test
+│   ├── ControllerSpec.js
+│   └── SpecRunner.html
+├── Index.
 Once the project set up is done run the ``` index.html``` file with LiveServer to have something like this.
 
 ![](https://i.imgur.com/b8GPo8y.png)
