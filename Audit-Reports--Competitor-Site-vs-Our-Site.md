@@ -99,15 +99,28 @@ from the image JavaScript files takes the most memory.
 
 ![](https://i.imgur.com/IO4Gx3Y.png)
 
-# Todo-List Openclassrooms app
+# Todo-List Openclassrooms app.
+
+![](https://i.imgur.com/2LUX6oT.png)
+
+# Performance
+ - The OC Todo-List app has great performance which is achieved reducing Time to interactive  and first contentful paint among others
+
+   however we could remove render blocking resources  by minifying the css files.
+
+# Accessibility 
+- To improve the accessibility labels an names could be used to help screen readers 
 
 
+# SEO
+- To improve SEO we could add a viewport, add meta-description and use legible fonts.
+Links in the app are crawlable and are descriptive
 
-Comparison of the two sites
+## Comparison of the two sites
 
 Competitor site | Our Site
 ------------ | -------------
- ![Lighthouse-report](https://i.imgur.com/FI1Oxtt.png) | ![](https://i.imgur.com/rS3U412.png)
+ ![Lighthouse-report](https://i.imgur.com/FI1Oxtt.png) | ![](https://i.imgur.com/2LUX6oT.png)
 Our competitor's site has a low performance | Our site by Far has a great performance
 -----------------------------------------------------------------------------------------
                    Ways to optimize performance of our site.
