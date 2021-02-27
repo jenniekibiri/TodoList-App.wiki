@@ -8,20 +8,22 @@
 
 The app is implemented using vue-js which is a javascript framework for building interactive web interfaces.
 
-- Controller.js
-##  contains all the methods  to perform any task in the todo
+##  Controller.js
+ contains all the methods  to perform any task in the todo
  - The controller act as linker between model and view files
 
 ## Model.js 
 creates an instance of the storage
  - Has functions to write data into the browsers local-storage and manipulate the data 
 
-## store.js
- - A "store" is basically a container that holds your application state. 
 
-## View.js  abstracts the DOM 
+
+## View.js 
+  - abstracts the DOM 
   - Takes a todo application event and registers the handler
   
+## store.js
+ - A "store" is basically a container that holds your application state. 
 
 ##  Helper.js
  - Has Helper functions which make complicated or repetitive tasks a bit easier, and keep your code DRY 
