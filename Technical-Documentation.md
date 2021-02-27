@@ -4,12 +4,43 @@
 `npm install` to Install the required  dependencies
 
 ![](https://i.imgur.com/IRUrDiK.png)
-- Controller.js contains all the methods  to perform any task in the todo
-- Model creates an instance of the storage
-- View abstracts the DOM 
-  - Takes a todo application event and registers the handler
+## Language And Framework used
 
-Test folder contains the tests and spec runner file
+The app is implemented using vue-js which is a javascript framework for building interactive web interfaces.
+
+- Controller.js contains all the methods  to perform any task in the todo
+ - The controller act as linker between model and view files
+
+- Model.js creates an instance of the storage
+ - Has functions to write data into the browsers local-storage and manipulate the data 
+
+-store.js
+ - A "store" is basically a container that holds your application state. 
+
+- View.js  abstracts the DOM 
+  - Takes a todo application event and registers the handler
+  
+
+- Helper.js
+ - Has Helper functions which make complicated or repetitive tasks a bit easier, and keep your code DRY 
+  ```javascript
+      window.qsa = function (selector, scope) {
+		return (scope || document).querySelectorAll(selector);
+	}; 
+```
+ - The function selects all elements with the same the classname.
+
+ - template.js
+  - let us bind data to the DOM.
+
+ - app.js
+  - main entry of our app where all functions are called
+
+
+- Test folder contains the tests and spec runner file.
+
+`ControllerSpec.js` - all the tests goes in this file
+ `SpecRunner.html` -  which is simply the HTML file that puts all your source and spec files together, runs them in a browser using that browser's JavaScript engine, and returns a page that shows you how many/which of your tests passed and failed
 
 Once the project set up is done run the ``` index.html``` file with LiveServer to have something like this.
 
