@@ -42,9 +42,11 @@ creates an instance of the storage
   - main entry of our app where all functions are called
 
 
-## Test folder contains the tests and spec runner file.
+## Test folder
 
-`ControllerSpec.js` - all the tests goes in this file
+ - contains the tests and spec runner file.
+
+- `ControllerSpec.js` - all the tests goes in this file
  `SpecRunner.html` -  which is simply the HTML file that puts all your source and spec files together, runs them in a browser using that browser's JavaScript engine, and returns a page that shows you how many/which of your tests passed and failed
 
 Once the project set up is done run the ``` index.html``` file with LiveServer to have something like this.
